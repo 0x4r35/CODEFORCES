@@ -99,3 +99,5 @@ D. Me When Median Problem
 
 
 ---
+
+## Note: Mene problem no **H** and **I** nahi kiya it was too tricky for me to solve and G problem par jada time spend kardiya maybe i will update it later  
